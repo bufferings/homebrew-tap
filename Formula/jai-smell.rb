@@ -1,6 +1,6 @@
 # bufferings/homebrew-tap の Formula/jai-smell.rb のテンプレート。
 #
-# 0.6.0 と 85fc96d13a6f6b43d4ef5b3c6fb8549a07e117b4992c349324c0e749f1452151 は、GitHub のリリースを公開した際に
+# 0.6.1 と 9d97a27bc94c9a7c4a120be48a7eddcd53e60a39e58dd605242659d6c285d3dd は、GitHub のリリースを公開した際に
 # .github/workflows/bump-formula.yml が置換し、tap にプッシュする。
 # ci.yml ではダミーの値に置換して brew style を実行する。
 #
@@ -10,10 +10,10 @@
 class JaiSmell < Formula
   desc "Flags unnatural Japanese expressions in text written by Claude Code"
   homepage "https://github.com/bufferings/jai-smell"
-  url "https://github.com/bufferings/jai-smell/releases/download/v0.6.0/jai-smell-0.6.0-arm64.tar.gz"
+  url "https://github.com/bufferings/jai-smell/releases/download/v0.6.1/jai-smell-0.6.1-arm64.tar.gz"
   # URL の「arm64」から「64」をバージョンとして解析するため、明記する
-  version "0.6.0"
-  sha256 "85fc96d13a6f6b43d4ef5b3c6fb8549a07e117b4992c349324c0e749f1452151"
+  version "0.6.1"
+  sha256 "9d97a27bc94c9a7c4a120be48a7eddcd53e60a39e58dd605242659d6c285d3dd"
   license "MIT"
 
   depends_on arch: :arm64
