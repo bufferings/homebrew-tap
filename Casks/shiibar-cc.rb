@@ -16,8 +16,8 @@
 # promising support that has never been tested. A source build from the
 # repository is the alternative for Intel Macs.
 cask "shiibar-cc" do
-  version "0.12.2"
-  sha256 "620a63c78124fdd8a4e750001d8d9cbe5ae4f7f06123a9fbf4b7698c450a07b1"
+  version "0.12.3"
+  sha256 "ae2c39f48008243c880b5b5cd01ccaf6cbf2fdad86b7def03ae4eb51df1b6259"
 
   url "https://github.com/bufferings/shiibar-cc/releases/download/v#{version}/shiibar-cc-#{version}-arm64.zip"
   name "Shiibar CC"
